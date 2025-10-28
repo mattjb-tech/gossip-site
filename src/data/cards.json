@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "image": "/assets/falling-over.jpg",
+    "categories": ["blunders"],
+    "text": {
+      "title": "The Big Mess",
+      "caption": "Who did we catch falling over this week?"
+    }
+   },
+
+  {
+    "id": 2,
+    "image": "/assets/director.jpg",
+    "categories": ["scandals", "interviews"],
+    "text": {
+      "title": "Ste McSteveson Tells All",
+      "caption": "The award winning director unleashes on those who cancelled his latest screenplay"
+    }
+   },
+
+     {
+    "id": 3,
+    "image": "/assets/wedding.jpg",
+    "categories": ["uplifting"],
+    "text": {
+      "title": "Stolen Hearts",
+      "caption": "The dream wedding that captured the nation's attention and hearts! Will third time be the charm for Roxanne?"
+    }
+   },
+
+  {
+    "id": 4,
+    "image": "/assets/crash.jpg",
+    "categories": ["interviews", "sports", "blunders"],
+    "text": {
+      "title": "Crashing Out",
+      "caption": "F1 Driver Ramon Sakashvili spills all about THAT racing incident"
+    }
+   },
+
+     {
+    "id": 5,
+    "image": "/assets/embarrassed.jpg",
+    "categories": ["opinion"],
+    "text": {
+      "title": "This Week's Top Messes",
+      "caption": "Which trainwreck was truly the peak of the week?"
+    }
+   }
+]
